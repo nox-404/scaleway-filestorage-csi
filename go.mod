@@ -1,6 +1,6 @@
 module github.com/scaleway/scaleway-filestorage-csi
 
-go 1.25.0
+go 1.27.0
 
 require (
 	github.com/container-storage-interface/spec v1.12.0
